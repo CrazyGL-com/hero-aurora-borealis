@@ -1,7 +1,7 @@
 {
 	"name": "@crazygl/hero-aurora-borealis",
-	"version": "0.1.0",
-	"description": "Aurora Borealis — volumetric ribbon curtains driven by FBM noise, with parallax and bloom.",
+	"version": "0.1.1",
+	"description": "Aurora Borealis — Northern lights — three volumetric ribbon curtains driven by FBM noise, with parallax on pointer/scroll, additive blending, and a starfield behind. A customizable CrazyGL animated hero section — WebGL, React, drop-in.",
 	"type": "module",
 	"main": "./dist/index.js",
 	"module": "./dist/index.js",
@@ -21,7 +21,7 @@
 		"LICENSE"
 	],
 	"dependencies": {
-		"@crazygl/core": "^0.1.0"
+		"@crazygl/core": "^0.1.1"
 	},
 	"peerDependencies": {
 		"react": ">=18",
@@ -36,5 +36,30 @@
 	},
 	"publishConfig": {
 		"access": "public"
+	},
+	"keywords": [
+		"aurora",
+		"atmospheric",
+		"volumetric",
+		"ribbons",
+		"scroll-driven",
+		"premium",
+		"aurora-borealis",
+		"crazygl",
+		"hero",
+		"hero-section",
+		"webgl",
+		"react",
+		"animation",
+		"ui",
+		"landing-page",
+		"interactive",
+		"frontend",
+		"component",
+		"canvas",
+		"three"
+	],
+	"bugs": {
+		"url": "https://github.com/crazygl-com/hero-aurora-borealis/issues"
 	}
 }
